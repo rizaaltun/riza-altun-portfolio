@@ -78,26 +78,27 @@ header.solid{background:rgba(5,9,23,.85);backdrop-filter:blur(10px)}
 .hero .tag{margin:18px 0 22px;font-size:clamp(13px,1.5vw,19px);text-shadow:0 2px 14px rgba(5,9,23,.9)}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .hero .tag,.hero .cta{opacity:0;transform:translateY(20px);transition:.7s ease 1s}.hero.on .tag,.hero.on .cta{opacity:1;transform:none}
+.hstage{position:absolute;inset:0;margin:0 auto;width:min(100%,160svh,1760px);z-index:1}
 .hc{position:absolute;z-index:1;transition:translate .6s cubic-bezier(.2,.8,.3,1)}
 .hc>div{border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;transform:translateY(120vh) rotate(var(--r0));transition:transform 1.3s cubic-bezier(.2,1.1,.3,1),opacity .4s;transition-delay:var(--dl);animation:float 7s ease-in-out infinite;animation-delay:var(--fd)}
 .hero.on .hc>div{opacity:1;transform:rotate(var(--r))}
 .hc video{width:100%;height:100%;object-fit:cover}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
-.hc0{width:34vw;aspect-ratio:16/9;right:4%;top:13%;--r:5deg;--r0:20deg;--dl:.15s;--fd:0s}
-.hc1{width:20vw;aspect-ratio:9/8;right:41%;top:9%;--r:-6deg;--r0:-20deg;--dl:.3s;--fd:-2s}
-.hc2{width:30vw;aspect-ratio:16/9;right:13%;top:47%;--r:-4deg;--r0:14deg;--dl:.45s;--fd:-4s}
-.hc3{width:11vw;aspect-ratio:450/960;right:1.5%;top:40%;--r:8deg;--r0:30deg;--dl:.6s;--fd:-1s}
-.hc4{width:24vw;aspect-ratio:960/444;right:46%;top:40%;--r:4deg;--r0:-14deg;--dl:.7s;--fd:-3s}
-.hc5{width:11vw;aspect-ratio:450/800;right:63%;top:11%;--r:7deg;--r0:-26deg;--dl:.8s;--fd:-5s}
+.hc0{width:34%;aspect-ratio:16/9;right:4%;top:13%;--r:5deg;--r0:20deg;--dl:.15s;--fd:0s}
+.hc1{width:20%;aspect-ratio:9/8;right:41%;top:9%;--r:-6deg;--r0:-20deg;--dl:.3s;--fd:-2s}
+.hc2{width:30%;aspect-ratio:16/9;right:13%;top:47%;--r:-4deg;--r0:14deg;--dl:.45s;--fd:-4s}
+.hc3{width:11%;aspect-ratio:450/960;right:1.5%;top:40%;--r:8deg;--r0:30deg;--dl:.6s;--fd:-1s}
+.hc4{width:24%;aspect-ratio:960/444;right:46%;top:40%;--r:4deg;--r0:-14deg;--dl:.7s;--fd:-3s}
+.hc5{width:11%;aspect-ratio:450/800;right:63%;top:11%;--r:7deg;--r0:-26deg;--dl:.8s;--fd:-5s}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,rgba(5,9,23,.88));z-index:2;pointer-events:none}
-@media (max-width:760px){.hc0{width:62vw;right:-6%;top:15%}.hc1{width:40vw;right:52%;top:18%}.hc2{width:58vw;right:30%;top:38%}.hc3{width:24vw;right:3%;top:35%}.hc4{display:none}.hc5{width:22vw;right:74%;top:36%}header{background:rgba(5,9,23,.85)}}
+@media (max-width:760px){.hstage{width:100%}.hc0{width:62%;right:-6%;top:15%}.hc1{width:40%;right:52%;top:18%}.hc2{width:58%;right:30%;top:38%}.hc3{width:24%;right:3%;top:35%}.hc4{display:none}.hc5{width:22%;right:74%;top:36%}header{background:rgba(5,9,23,.85)}}
 .mq{background:var(--lime);color:var(--deep);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:4}
 .mq div{display:inline-flex;gap:28px;align-items:center;padding-right:28px;animation:mq 26s linear infinite;font-family:var(--display);font-size:clamp(22px,3vw,40px);text-transform:uppercase}
 .mq i{font-style:normal}@keyframes mq{to{transform:translateX(-100%)}}
 </style>
 <main id="top">
 <section class="hero" id="hero">
-  <div class="hc hc0" data-depth="26"><div><video src="vid/pirpir.mp4?v=5" poster="img/p-pirpir.jpg?v=5" width="960" height="540" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc1" data-depth="-18"><div><video src="vid/luna.mp4?v=5" poster="img/p-luna.jpg?v=5" width="720" height="640" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc2" data-depth="40"><div><video src="vid/catpat.mp4?v=5" poster="img/p-catpat.jpg?v=5" width="960" height="540" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc3" data-depth="-30"><div><video src="vid/corap.mp4?v=5" poster="img/p-corap.jpg?v=5" width="450" height="960" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc5" data-depth="-36"><div><video src="vid/hop.mp4?v=5" poster="img/p-hop.jpg?v=5" width="450" height="800" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc4" data-depth="16"><div><video src="vid/atolye.mp4?v=5" poster="img/p-atolye.jpg?v=5" width="960" height="444" muted loop playsinline preload="none" aria-label=""></video></div></div>
+  <div class="hstage"><div class="hc hc0" data-depth="26"><div><video src="vid/pirpir.mp4?v=5" poster="img/p-pirpir.jpg?v=5" width="960" height="540" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc1" data-depth="-18"><div><video src="vid/luna.mp4?v=5" poster="img/p-luna.jpg?v=5" width="720" height="640" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc2" data-depth="40"><div><video src="vid/catpat.mp4?v=5" poster="img/p-catpat.jpg?v=5" width="960" height="540" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc3" data-depth="-30"><div><video src="vid/corap.mp4?v=5" poster="img/p-corap.jpg?v=5" width="450" height="960" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc5" data-depth="-36"><div><video src="vid/hop.mp4?v=5" poster="img/p-hop.jpg?v=5" width="450" height="800" muted loop playsinline preload="none" aria-label=""></video></div></div><div class="hc hc4" data-depth="16"><div><video src="vid/atolye.mp4?v=5" poster="img/p-atolye.jpg?v=5" width="960" height="444" muted loop playsinline preload="none" aria-label=""></video></div></div></div>
   <div class="wrap">
     <h1 id="title" lang="en" aria-label="AI Creative Technologist">AI Creative Technologist</h1>
     <p class="mono tag" data-en="Games · Interactive Stories · Visual Design" data-tr="Oyunlar · Etkileşimli Hikâyeler · Görsel Tasarım">Games · Interactive Stories · Visual Design</p>
